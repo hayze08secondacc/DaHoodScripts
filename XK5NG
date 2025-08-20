@@ -1,0 +1,3 @@
+getgenv()._="Join discord.gg/msgabv2t9Q | discord.gg/stando to get latest update ok bai | If you pay for this script you get scammed, this script is completely free ok"
+getgenv().UiTheme = "Black" --[ Black | Gray | White ]
+loadstring(game:HttpGet("https://xk5ng.github.io/XK5NG"))()
